@@ -1,13 +1,13 @@
 // Uygulamalar
 // 1
 var ogrenci_adi = "Elif";
-var ogrenci_soyadi = "Yavuz";
-var ogrenci_no = "2411106013";
+var ogrenci_soyadi = "Y***";
+var ogrenci_no = "**********";
 var ogrenci_cinsiyeti = "Kız";
-var ogrenci_tc_kimlik = "103********";
-var ogrenci_dogum_yılı = 2005;
-var ogrenci_adres_bilgisi = "Kütahya, Türkiye";
-var ogrenci_yas = 21;
+var ogrenci_tc_kimlik = "**********";
+var ogrenci_dogum_yılı = 20**;
+var ogrenci_adres_bilgisi = "Türkiye";
+var ogrenci_yas = **;
 
 Console.WriteLine(ogrenci_adi);
 Console.WriteLine(ogrenci_soyadi);
